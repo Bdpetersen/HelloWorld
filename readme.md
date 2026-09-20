@@ -12,6 +12,7 @@ Instructions for using the software:
 
 1. The program displays Hello World right after you build.
 
+https://www.youtube.com/watch?v=28LnCHoeHXQ
 
 ## Development Environment
 
