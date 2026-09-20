@@ -17,4 +17,4 @@ Instructions for using the software:
 
 To recreate the development environment, you need the following software and/or libraries with the specified versions:
 
-* You will just need default Python
+* You will just need default Python installed
